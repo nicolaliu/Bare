@@ -1,0 +1,20 @@
+.zen-hide,
+.zen-force-hide { display: none !important; }
+
+/* picker: hover vs marked-to-keep vs marked-to-hide */
+.zen-picker-hover { outline: 2px dashed #ff8fa8 !important; outline-offset: -2px !important; cursor: crosshair !important; }
+.zen-pick-keep    { outline: 3px solid  #22aa77 !important; outline-offset: -3px !important; }
+.zen-pick-hide    { outline: 3px solid  #ff375f !important; outline-offset: -3px !important; }
+
+#zen-picker-bar {
+  position: fixed; top: 12px; left: 50%; transform: translateX(-50%);
+  z-index: 2147483647; background: #111; color: #fff;
+  padding: 7px 8px 7px 14px; border-radius: 10px;
+  font: 13px/1.4 -apple-system, system-ui, sans-serif;
+  box-shadow: 0 6px 24px rgba(0,0,0,.35);
+  display: flex; align-items: center; gap: 10px; pointer-events: auto;
+}
+#zen-picker-bar .zen-count { opacity: .8; font-size: 12px; }
+#zen-picker-bar button { font: inherit; border: 0; border-radius: 7px; padding: 5px 12px; cursor: pointer; }
+#zen-picker-bar .zen-done   { background: #fff; color: #111; }
+#zen-picker-bar .zen-cancel { background: transparent; color: #bbb; padding: 5px 6px; }

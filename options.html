@@ -1,0 +1,35 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Bare · 网站管理</title>
+<style>
+  body { font: 14px/1.55 -apple-system, system-ui, sans-serif; color: #111; max-width: 720px; margin: 40px auto; padding: 0 20px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .sub { color: #666; margin: 0 0 24px; }
+  .add { display: flex; gap: 8px; margin-bottom: 24px; }
+  .add input { flex: 1; font: inherit; padding: 9px 12px; border: 1px solid #ddd; border-radius: 8px; }
+  .add button { font: inherit; border: 0; background: #111; color: #fff; border-radius: 8px; padding: 9px 16px; cursor: pointer; }
+  .site { border: 1px solid #eee; border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
+  .site-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .site-host { font-weight: 600; word-break: break-all; }
+  .badge { font-size: 11px; background: #eef; color: #446; border-radius: 5px; padding: 1px 6px; margin-left: 8px; font-weight: 400; }
+  .controls { display: flex; align-items: center; gap: 14px; white-space: nowrap; }
+  .controls label { font-size: 13px; color: #444; display: flex; align-items: center; gap: 5px; }
+  .del-site { color: #ff375f; background: none; border: 0; cursor: pointer; font-size: 13px; }
+  .rules { margin-top: 10px; border-top: 1px dashed #eee; padding-top: 10px; }
+  .rule { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; padding: 3px 0; color: #333; }
+  .rule code { background: #f5f5f5; padding: 1px 6px; border-radius: 4px; font-size: 12px; }
+  .rule .k { color: #888; margin-right: 8px; }
+  .del { color: #ff375f; background: none; border: 0; cursor: pointer; }
+  .empty { color: #999; font-size: 13px; margin-top: 8px; }
+  .none { color: #999; text-align: center; padding: 40px; }
+</style>
+<h1>Bare · 网站管理</h1>
+<p class="sub">扩展只在下面列出的网站上生效，其余一律不碰。加了网站后，去该站点用弹窗里的“选择要保留的元素”设定规则。</p>
+
+<div class="add">
+  <input id="domain" placeholder="添加网站，例如 youtube.com 或 s.taobao.com">
+  <button id="addBtn">添加</button>
+</div>
+
+<div id="list"></div>
+<script src="options.js"></script>

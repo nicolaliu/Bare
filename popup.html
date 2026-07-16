@@ -1,0 +1,26 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  body { font: 13px/1.5 -apple-system, system-ui, sans-serif; width: 290px; margin: 0; padding: 14px; color: #111; }
+  h1 { font-size: 14px; margin: 0 0 2px; }
+  .host { color: #666; font-size: 12px; margin-bottom: 12px; word-break: break-all; }
+  button { font: inherit; border: 0; border-radius: 8px; padding: 8px 10px; cursor: pointer; width: 100%; margin-bottom: 8px; }
+  .primary { background: #111; color: #fff; }
+  .ghost { background: #f0f0f0; color: #111; }
+  .manual { display: flex; gap: 6px; margin: 2px 0 8px; }
+  .manual input { flex: 1; font: 12px inherit; padding: 6px 8px; border: 1px solid #ddd; border-radius: 6px; min-width: 0; }
+  .manual button { width: auto; margin: 0; padding: 6px 10px; background: #f0f0f0; color: #111; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+  .rules { border-top: 1px solid #eee; padding-top: 10px; margin-top: 4px; }
+  .rule { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; padding: 4px 0; color: #333; }
+  .rule code { background: #f5f5f5; padding: 1px 5px; border-radius: 4px; font-size: 11px; max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: inline-block; vertical-align: middle; }
+  .del { color: #ff375f; cursor: pointer; background: none; width: auto; padding: 0; margin: 0; font-size: 13px; }
+  .empty { color: #999; font-size: 12px; }
+  .manage { text-align: center; font-size: 12px; color: #0066cc; cursor: pointer; margin-top: 6px; }
+  .badge { font-size: 10px; background: #eef; color: #446; border-radius: 4px; padding: 1px 5px; margin-left: 6px; }
+</style>
+<h1>Bare</h1>
+<div class="host" id="host"></div>
+<div id="body"></div>
+<div class="manage" id="manage">管理全部网站 →</div>
+<script src="popup.js"></script>
