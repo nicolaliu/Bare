@@ -13,7 +13,8 @@ Bare is a Chrome extension that turns the sites *you* pick into a clean, minimal
 ## English
 
 ### Why
-Feeds, recommendations, and infinite scroll are engineered to keep you there — their goal (more time on site) is the opposite of yours (find the thing and leave). Bare hands the control back to you: **you decide what stays on the page.**
+Attention is the only real currency of life.
+Feeds, recommendations, and infinite scroll are engineered to keep you there — their goal (more time on site) is the opposite of yours (find the thing and leave). Bare hands the control back to you: **you decide what stays on the page，gain your attention back, gain your life back.** 
 
 It runs **only on the sites you explicitly add**, and only after you grant permission for that site. All your rules are stored **locally** in your browser — no account, no server, no tracking, no ads.
 
@@ -74,7 +75,8 @@ Issues and PRs welcome. Development notes and the engine's internals are in [DEV
 ## 中文
 
 ### 为什么做它
-推荐流、无限滚动是被专门设计来"留住你"的——它的目标(让你多待)和你的目标(拿了就走)正好相反。Bare 把控制权还给你:**页面上留什么,你说了算。**
+注意力是人生唯一且真实的货币。
+推荐流、无限滚动是被专门设计来"留住你"的——它的目标(让你多待)和你的目标(拿了就走)正好相反。Bare 把控制权还给你:**页面上留什么,你说了算，拿回你的注意力，拿回属于你的人生。**
 
 它**只在你明确添加的网站上运行**,而且要经你授权后才生效。所有规则都**仅存在你本地浏览器**——无账号、无服务器、无追踪、无广告。
 
