@@ -19,7 +19,7 @@ It runs **only on the sites you explicitly add**, and only after you grant permi
 
 ### Install
 
-**From the Chrome Web Store** — *(pending review; link coming soon)*
+**From the Chrome Web Store** — *https://chromewebstore.google.com/detail/bare/gfdhbkkipdebjbpejcjebnejfaepjfpk*
 
 **Load it manually (works today):**
 1. Download this repository (green **Code** button → **Download ZIP**, then unzip — or `git clone`).
@@ -80,7 +80,7 @@ Issues and PRs welcome. Development notes and the engine's internals are in [DEV
 
 ### 安装
 
-**从 Chrome 应用商店** —— *(审核中,链接稍后补上)*
+**从 Chrome 应用商店** —— *https://chromewebstore.google.com/detail/bare/gfdhbkkipdebjbpejcjebnejfaepjfpk*
 
 **手动加载(现在就能用):**
 1. 下载本仓库(绿色 **Code** 按钮 → **Download ZIP**,解压;或 `git clone`)。
